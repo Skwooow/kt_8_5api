@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КТ 8 задачи To Do</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <h1>Задачи</h1>
+            <div class="task-form">
+                <input type="text" id="task-input" class="task-form__input" placeholder="Введите название задачи..." maxlength="100">
+                <button id="add-task-btn" class="task-form__btn">Добавить</button>
+            </div>
+        </header>
+
+    <main class="board">
+        <section class="column" data-column="todo" ondragover="handleDragOver(event)" ondrop="handleDrop(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)">
+            <h2 class="column__title column__title--todo">To Do</h2>
+            <div class="column__body" id="todo"></div>
+        </section>
+
+        <section class="column" data-column="inprogress" ondragover="handleDragOver(event)" ondrop="handleDrop(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)">
+            <h2 class="column__title column__title--inprogress">In Progress</h2>
+            <div class="column__body" id="inprogress"></div>
+        </section>
+
+        <section class="column" data-column="done" ondragover="handleDragOver(event)" ondrop="handleDrop(event)" ondragenter="handleDragEnter(event)" ondragleave="handleDragLeave(event)">
+            <h2 class="column__title column__title--done">Done</h2>
+            <div class="column__body" id="done"></div>
+        </section>
+    </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
